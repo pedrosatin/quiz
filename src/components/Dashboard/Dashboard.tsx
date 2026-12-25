@@ -31,7 +31,7 @@ export default function Dashboard() {
       <h1 className="text-2xl font-bold text-gray-900 dark:text-gray-100">📊 Dashboard</h1>
 
       {/* Summary stats */}
-      <div className="grid grid-cols-2 lg:grid-cols-4 gap-3">
+      <div className="grid grid-cols-2 lg:grid-cols-3 gap-3">
         <StatsCard
           icon="🎮"
           label="Quizzes completados"
@@ -41,11 +41,7 @@ export default function Dashboard() {
           icon="🎯"
           label="Acurácia geral"
           value={formatPercent(analytics.totalCorrect, analytics.totalAnswered)}
-        />
-        <StatsCard
-          icon="✅"
-          label="Respostas corretas"
-          value={`${analytics.totalCorrect}/${analytics.totalAnswered}`}
+          sublabel={`${analytics.totalCorrect}/${analytics.totalAnswered}`}
         />
         <StatsCard
           icon="⏱"

@@ -29,7 +29,7 @@ export default function CategoryCard({ category, logos, onPlay }: CategoryCardPr
   const icon = CATEGORY_ICONS[category] ?? '🏷️'
 
   return (
-    <article className="bg-white dark:bg-gray-800 rounded-2xl shadow-sm border border-gray-200 dark:border-gray-700 p-5 flex flex-col gap-4 hover:shadow-md transition-shadow animate-fade-in">
+    <article className="relative bg-white dark:bg-gray-800 rounded-2xl shadow-sm border border-gray-200 dark:border-gray-700 p-5 flex flex-col gap-4 hover:shadow-md transition-shadow animate-fade-in">
       <div className="flex items-start justify-between gap-2">
         <div className="flex items-center gap-3">
           <span className="text-3xl" role="img" aria-label={category}>{icon}</span>
@@ -70,7 +70,7 @@ export default function CategoryCard({ category, logos, onPlay }: CategoryCardPr
 
       <button
         onClick={() => onPlay(category)}
-        className="w-full py-2.5 bg-indigo-600 hover:bg-indigo-700 active:bg-indigo-800 text-white rounded-xl font-medium text-sm transition-colors focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2 dark:focus:ring-offset-gray-800"
+        className="w-full py-2.5 bg-indigo-600 hover:bg-indigo-700 active:bg-indigo-800 text-white rounded-xl font-medium text-sm transition-colors focus:outline-none focus:ring-2 focus:ring-indigo-500 focus:ring-offset-2 dark:focus:ring-offset-gray-800 after:absolute after:inset-0 after:rounded-2xl after:content-['']"
         aria-label={`Jogar quiz de ${category}`}
       >
         Jogar Agora ▶

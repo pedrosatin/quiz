@@ -5,6 +5,7 @@ import { useQuiz } from '../hooks/useQuiz'
 import { useProgress } from '../hooks/useProgress'
 import { getCategoryFromSlug } from '../utils/dataLoader'
 import QuestionCard from '../components/Quiz/QuestionCard'
+import QuizSkeleton from '../components/Quiz/QuizSkeleton'
 import type { QuizAnswerRecord } from '../types'
 
 export default function QuizPage() {
@@ -84,19 +85,11 @@ export default function QuizPage() {
   )
 
   if (!isDataLoaded || !selectedCategory) {
-    return (
-      <div className="flex items-center justify-center py-24">
-        <div className="animate-spin text-4xl">⏳</div>
-      </div>
-    )
+    return <QuizSkeleton />
   }
 
   if (!currentQuestion) {
-    return (
-      <div className="flex items-center justify-center py-24 text-gray-400">
-        Preparando quiz…
-      </div>
-    )
+    return <QuizSkeleton />
   }
 
   const brandColor = getBrandColor(currentQuestion.logo.simpleIconsSlug)
