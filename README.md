@@ -17,7 +17,7 @@ How many brands do you recognize by the logo alone? Pick a category, answer ten 
 
 ## Play it
 
-There is no hosted version yet, so run it locally:
+Play it at https://quiz.pedrosatin.com/, or run it locally:
 
 ```sh
 git clone https://github.com/pedrosatin/quiz.git
