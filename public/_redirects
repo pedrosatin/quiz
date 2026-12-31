@@ -1,6 +1,9 @@
-/quiz /index.html 200
-/quiz/* /index.html 200
-/results /index.html 200
-/results/* /index.html 200
-/dashboard /index.html 200
-/dashboard/* /index.html 200
+/quiz / 200
+/quiz/ / 200
+/quiz/* / 200
+/results / 200
+/results/ / 200
+/results/* / 200
+/dashboard / 200
+/dashboard/ / 200
+/dashboard/* / 200
